@@ -1,60 +1,52 @@
-# Hi, I'm Junbo Huang (`uuo00n`)
+<div align="center">
 
-Software Engineering undergraduate focused on mobile and full-stack product delivery, with strong hands-on experience in AI-assisted engineering workflows.
-I am a dedicated Vibe Coding practitioner, using AI collaboration to ship faster while maintaining engineering quality.
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=hi%EF%BC%8CIm%20JunBo&center=true&size=27&color=A855F7)
 
-## Professional Snapshot
+![coding](https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/coding.gif)
 
-- Based in China, building production-oriented apps with a strong mobile foundation.
-- Focus areas: Flutter, Kotlin, TypeScript, Go, Spring, backend APIs, and delivery automation.
-- Currently learning Machine Learning and AI Agent Development.
-- Open to collaboration on mobile/full-stack products and engineering workflow improvements.
+*Where exactly does the boundary between humans and AI lie?*
 
-## Selected Achievements
+</div>
 
-- **2023 National Vocational Skills Competition (China)**, Mobile Application Development: **Silver Medal**.
-- **21st Liaoning Provincial Vocational Skills Competition**, Mobile Application Design and Development: **Second Prize**.
-- **14th Dalian Vocational Skills Competition**, Mobile Application Development: **Gold Medal**.
-- **2nd Liaoning Provincial Vocational Skills Competition**, Mobile Application Development: **Gold Medal**.
-- **PRC Vocational Skills Competition**, Mobile Application Development: **Top 10**.
-- **WorldSkills Competition**, Mobile Application Development: **China National Training Team Member**.
+# 👋 Hi, I'm Junbo Huang (`uuo00n`)
 
-## Vibecoding in Practice
+Software engineering student, and **AI Technology Solutions Research Intern at Genpact Digital**.
 
-I use `vibecoding` as an engineering method, not a shortcut.
+I build **internal enterprise platforms** and **AI agents**. The UI is React / TypeScript; the backend and agents are Python. The work covers tool calling, structured extraction, human review, and browser automation, so business processes stay stable, controllable, and traceable.
 
-**Toolchain**
+## 💼 Now
 
-- Codex, Cursor, ChatGPT, Claude
-- GitHub, GitHub Actions
-- Flutter/Dart toolchain, Node.js ecosystem, Docker
+- **Genpact Digital** — AI Technology Solutions Research Intern
+  - Internal platforms for business processes, across frontend and backend
+  - Vertical-domain agents: model calls, workflow orchestration, structured data, and integration with existing business systems
 
-**Workflow**
+## 🛠️ Tech Stack
 
-1. Spec first: turn requirements into explicit acceptance criteria.
-2. Fast prototype: use AI to draft code and alternatives quickly.
-3. Human review: enforce architecture, naming, and maintainability standards.
-4. Test and verify: run targeted tests, regression checks, and edge-case validation.
-5. Ship safely: merge with CI checks, keep observability, and preserve rollback paths.
+- 💬 **Languages:** Python, TypeScript, Kotlin, Java
+- 🎨 **Frontend:** React, Vite, Tailwind CSS, shadcn/ui
+- ⚡ **Backend:** FastAPI, SQLAlchemy, Alembic, Pydantic
+- 🗄️ **Data:** PostgreSQL, SQLite, Redis, Qdrant
+- 🤖 **AI:** LangGraph, LangChain, hybrid retrieval and reranking, schema-constrained output, agent orchestration and tool calling
+- 📱 **Mobile:** Android, Jetpack Compose
 
-**Quality Gates**
+## 🏆 Achievements
 
-- PR checklist for scope, risk, and backward compatibility.
-- Required test pass before merge (unit/integration where applicable).
-- Explicit logging and error-handling standards for key paths.
-- Keep changes small and reversible to reduce release risk.
+- 🇨🇳 **WorldSkills** · Mobile Application Development · **China National Training Team**
+- 🔟 **PRC National Vocational Skills Competition** · Mobile Application Development · **10th Place**
+- 🥈 **2023 National Vocational College Skills Competition** · Mobile Application Development · **Silver Medal**
+- 🥇 **2nd Liaoning Provincial Vocational Skills Competition** · Mobile Application Development · **Gold Medal**
+- 🎖️ **21st Liaoning Provincial Vocational Skills Competition** · Mobile Application Design and Development · **Second Prize**
+- 🥇 **14th Dalian Vocational Skills Competition** · Mobile Application Development · **Gold Medal**
 
-## Tech Focus
+## 📊 GitHub
 
-- **Frontend/Mobile**: Flutter, Kotlin, TypeScript, Vue
-- **Backend**: Go, Java, Spring, Node.js, Python, Nginx
-- **Data**: MySQL, PostgreSQL, SQLite, MongoDB, Redis
-- **Infra/DevOps**: Docker, Linux, GitHub Actions
+<div align="center">
 
-
-## GitHub Stats
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=uuo00n&theme=github_dark" alt="Profile details" />
 
 <p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=uuo00n&count_private=true&show_icons=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uuo00n&layout=compact&langs_count=8" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=uuo00n&theme=github_dark" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=uuo00n&theme=github_dark&utcOffset=8" alt="Productive time" />
 </p>
+
+</div>
